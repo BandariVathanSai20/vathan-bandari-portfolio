@@ -1,236 +1,70 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-
-<title>Bandari Vathan Sai | Cybersecurity Portfolio</title>
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Bandari Vathan Sai is a final-year cybersecurity student and software builder interested in application security, digital evidence integrity, and resilient systems.">
+  <title>Bandari Vathan Sai — Cybersecurity & Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<canvas id="matrix"></canvas>
-
-<!-- TERMINAL INTRO -->
-
-<div id="terminal-intro">
-
-<div class="terminal-window">
-
-<p id="terminal-text"></p>
-
-</div>
-
-</div>
-
-<!-- MAIN WEBSITE -->
-
-<div id="main-content">
-
-<header>
-
-<h1 class="typing"></h1>
-
-<p>Aspiring Penetration Tester | Cybersecurity Enthusiast</p>
-
-</header>
-
-
-<section>
-
-<h2>About Me</h2>
-
-<p>
-
-Cybersecurity enthusiast passionate about penetration testing, vulnerability assessment,
-network security. I enjoy building security labs, analyzing attacker behavior,
-and developing tools that improve system security.
-
-</p>
-
-</section>
-
-
-<section>
-
-<h2>Cybersecurity Skills</h2>
-
-<div class="skills">
-
-<span>Penetration Testing</span>
-<span>Vulnerability Assessment</span>
-<span>OWASP Top 10</span>
-<span>Information Gathering</span>
-<span>Network Security</span>
-<span>Cryptography Basics</span>
-<span>Threat Analysis</span>
-<span>Honeypot Deployment</span>
-<span>Log Analysis</span>
-
-</div>
-
-</section>
-
-
-<section>
-
-<h2>Technical Skills</h2>
-
-<div class="skills">
-
-<span>Linux</span>
-<span>Python</span>
-<span>Networking</span>
-<span>Nmap</span>
-<span>Wireshark</span>
-<span>Burp Suite</span>
-<span>Git</span>
-<span>GitHub</span>
-
-</div>
-
-</section>
-
-
-<section>
-
-<h2>Projects</h2>
-
-<div class="card">
-
-<h3>Hybrid Honeypot Lab</h3>
-
-<p>
-
-Implemented Cowrie and Pentbox honeypots to capture attacker behavior
-and analyze intrusion attempts.
-
-</p>
-
-<a href="https://github.com/BandariVathanSai20/Hybrid-Honeypot-Lab-Cowrie-Pentbox">
-
-View Project
-
-</a>
-
-</div>
-
-<div class="card">
-
-<h3>SOC Environment</h3>
-
-<p>
-
-Python based SOC-OpenEnv simulates realistic cybersecurity events such as
-brute-force login attempts,SQL injection attacks, and multi-stage Advanced Persistent Threats.
-Agents must classify each event as normal, suspicious, or attack.
-
-</p>
-
-<a href="https://github.com/BandariVathanSai20/soc-openenv">
-
-View Project
-
-</a>
-
-</div>
-
-
-<div class="card">
-
-<h3>Basic Packet Sniffer</h3>
-
-<p>
-
-Python based network packet sniffer used to monitor network traffic
-and analyze packets.
-
-</p>
-
-<a href="https://github.com/BandariVathanSai20/CodeAlpha_Basic-Packet-Sniffer">
-
-View Project
-
-</a>
-
-</div>
-
-
-<div class="card">
-
-<h3>Phishing Awareness Training</h3>
-
-<p>
-
-Security awareness project explaining phishing attacks
-and prevention techniques.
-
-</p>
-
-<a href="https://github.com/BandariVathanSai20/CodeAlpha_Phishing-Awareness-Traning">
-
-View Project
-
-</a>
-
-</div>
-
-</section>
-
-
-<section>
-
-<h2>Certifications</h2>
-
-<ul class="certs">
-
-<li>Networking Essentials (CISCO) – ICT Academy</li>
-<li>Ethical Hacking Training – Internshala</li>
-<li>Ethical Hacking Course – Udemy</li>
-<li>Cyber Security Internship – CodeAlpha</li>
-<li>Introduction to Cyber Security – Infosys Springboard</li>
-<li>Fundamentals of Cryptography – Infosys Springboard</li>
-<li>Fundamentals of Information Security – Infosys Springboard</li>
-<li>Git & GitHub Training – Internshala</li>
-<li>UI/UX Design Training – Internshala</li>
-
-</ul>
-
-</section>
-
-
-<section>
-
-<h2>Contact</h2>
-
-<p>Email: vathan809@gmail.com</p>
-
-<p>
-
-GitHub:
-<a href="https://github.com/BandariVathanSai20">
-
-github.com/BandariVathanSai20
-
-</a>
-
-</p>
-
-</section>
-
-
-<footer>
-
-<p>© 2026 Bandari Vathan Sai</p>
-
-</footer>
-
-</div>
-
-<script src="script.js"></script>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Bandari Vathan Sai, home"><span class="brand-mark">BV<span>.</span></span><span class="brand-name">BANDARI VATHAN SAI</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span>+</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#stack">Stack</a><a href="#education">Education</a><a class="nav-resume" href="resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> CYBERSECURITY <i>×</i> SOFTWARE DEVELOPMENT</p>
+        <h1 class="hero-name">Bandari<br><span>Vathan Sai.</span></h1>
+        <p class="hero-role">Cybersecurity student <i>·</i> Aspiring SOC analyst & penetration tester</p>
+        <p class="hero-secondary-role">Also open to software development & IT support opportunities.</p>
+        <p class="hero-lede">Final-year B.Tech CSE student building practical security tools and testing how systems behave. Focused on security operations, penetration testing, and secure software.</p>
+        <div class="hero-actions"><a class="button button-primary" href="resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a><a class="button button-outline" href="#work">Explore projects <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="mailto:vathanbkssvs@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-status"><span class="status-light"></span> Open to opportunities <span class="status-sep">/</span> Local time <time id="local-clock" aria-label="Your local time">--:--:--</time></div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract digital evidence interface showing integrity verification and access control" role="img">
+        <div class="visual-top"><span><i></i><i></i><i></i></span><span class="visual-path">CYBERVAULTX9&nbsp; / &nbsp;EVIDX</span><span class="visual-menu">•••</span></div>
+        <div class="visual-body"><div class="visual-side"><span class="side-icon active">⌂</span><span class="side-icon">▧</span><span class="side-icon">⌁</span><span class="side-icon">⚙</span></div><div class="visual-main"><p class="visual-kicker">EVIDENCE CONTROL PLANE <span>DEV / 01</span></p><div class="visual-title">Security test workspace<span class="cursor"></span></div><div class="hash-card"><div class="hash-icon">⌑</div><div><small>SHA-256 CHECK</small><strong>Integrity workflow</strong></div><span class="verified"><i></i> TESTED</span></div><div class="visual-stats"><div><small>AUTHENTICATION</small><strong>JWT <span>●</span></strong></div><div><small>ACCESS CONTROL</small><strong>UNDER REVIEW <span>↗</span></strong></div></div><div class="visual-code"><span>01</span> TEST ENV<span> · </span>ROLE CHECK<span> · </span>HASH<span> · </span>JWT</div></div></div>
+        <div class="visual-footer"><span><i class="cyan-dot"></i> TEST ENVIRONMENT</span><b>IN DEVELOPMENT</b><span class="visual-latency">FASTAPI / POSTGRES / JWT</span></div>
+        <div class="visual-glow"></div>
+      </div>
+      <div class="hero-index"><span>01</span><span class="index-line"></span><span>PORTFOLIO / 2026</span></div>
+    </section>
+
+    <div class="signal-strip"><div class="signal-inner"><span>THREAT ANALYSIS</span><b>✳</b><span>SECURE DEVELOPMENT</span><b>✳</b><span>DIGITAL EVIDENCE</span><b>✳</b><span>NETWORK DEFENSE</span><b>✳</b><span>THREAT ANALYSIS</span></div></div>
+
+    <section class="section wrap work-section" id="work">
+      <div class="section-head"><div><p class="section-kicker"><span>01</span> / SELECTED WORK</p><h2>Built to solve<br><span>real problems.</span></h2></div><p class="section-note">Security experiments and software projects, built with curiosity and attention to detail.</p></div>
+      <article class="featured-project">
+        <div class="featured-art"><div class="featured-art-grid"></div><div class="vault-orbit orbit-a"></div><div class="vault-orbit orbit-b"></div><div class="vault-lock"><span>⌑</span></div><span class="art-node node-1">HASH</span><span class="art-node node-2">RBAC</span><span class="art-node node-3">AUDIT</span><span class="art-label">TRUST THE EVIDENCE.</span><span class="art-index">PROJECT 001 / FLAGSHIP</span></div>
+        <div class="featured-copy"><div class="project-label"><span>01 / TEAM PROJECT</span><span class="dev-badge"><i></i> IN DEVELOPMENT</span></div><h3>EvidX</h3><p class="project-subtitle">Secure digital evidence management platform</p><p class="project-description">I primarily handle backend development, database setup, integration, and security testing as one of two team members; my teammate leads the frontend. I’ve tested authentication, access-control, evidence, and integrity workflows in an isolated environment.</p><div class="feature-list"><span><i>01</i> FastAPI backend & PostgreSQL test setup</span><span><i>02</i> JWT expiry, roles & ownership workflows</span><span><i>03</i> SHA-256 integrity and custody-flow testing</span></div><div class="project-meta"><div class="tag-row"><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>React team frontend</span></div><a class="project-link" href="https://github.com/CyberVaultX9/EvidX9" target="_blank" rel="noreferrer">View EvidX on GitHub <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+      <div class="project-grid">
+        <article class="project-card"><div class="card-visual ids-visual"><span class="card-code-label">NETWORK IDS / PROTOTYPE</span><div class="ids-overview"><span>FEATURES <b>78</b></span><span>MODEL <b>RANDOM FOREST</b></span><span>THRESHOLD <b>0.40</b></span></div><div class="ids-classes"><i>ATTACK</i><i>BENIGN</i><i>UNKNOWN</i></div></div><div class="project-card-copy"><div class="project-label"><span>02 / MACHINE LEARNING</span><span class="project-arrow">↗</span></div><h3>Network Intrusion Detection System</h3><p>Random Forest prototype using 78 traffic features to classify Attack, Benign, or Unknown and assign Critical, High, Medium, or Low severity. Streamlit dashboard with Overview, Alerts, Analytics, and Model pages. Evaluation is ongoing.</p><div class="tag-row"><span>Python</span><span>Random Forest</span><span>Streamlit</span><span>78 features</span></div></div></article>
+        <article class="project-card"><div class="card-visual soc-visual"><span class="card-code-label">SOC TELEMETRY / SIMULATION</span><div class="log-row"><i class="log-alert"></i><span>AUTH_FAILURE</span><b>REVIEW</b></div><div class="log-row"><i class="log-warn"></i><span>SQL_INJECTION</span><b>TRIAGE</b></div><div class="log-row"><i class="log-safe"></i><span>APT_SEQUENCE</span><b>ANALYZE</b></div><div class="soc-status"><span>EVENT QUEUE</span><strong>SIMULATED <i>LAB</i></strong></div></div><div class="project-card-copy"><div class="project-label"><span>03 / SECURITY OPERATIONS</span><span class="project-arrow">↗</span></div><h3>SOC Simulation Environment</h3><p>Python-based environment for simulated brute-force, SQL injection, and APT events, with log analysis and attack classification workflows.</p><div class="tag-row"><span>Python</span><span>Log analysis</span><span>Threat detection</span></div><a class="project-link project-card-link" href="https://github.com/BandariVathanSai20/soc-openenv" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card"><div class="card-visual honeypot-visual"><span class="card-code-label">DECEPTION LAB / COWRIE + PENTBOX</span><div class="honey-node honey-a">SSH</div><div class="honey-node honey-b">TELNET</div><div class="honey-trace"></div><div class="honey-state">HONEYPOT EVENTS <b>OBSERVED</b></div></div><div class="project-card-copy"><div class="project-label"><span>04 / THREAT RESEARCH</span><span class="project-arrow">↗</span></div><h3>Hybrid Honeypot Lab</h3><p>Set up Cowrie and Pentbox honeypots to observe attacker behavior and analyze captured intrusion attempts.</p><div class="tag-row"><span>Cowrie</span><span>Pentbox</span><span>Log analysis</span></div><a class="project-link project-card-link" href="https://github.com/BandariVathanSai20/Hybrid-Honeypot-Lab-Cowrie-Pentbox" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card"><div class="card-visual packet-visual"><span class="card-code-label">LIVE CAPTURE / SCAPY</span><div class="packet-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="packet-data"><span>IP / PORT</span><span>PROTOCOL</span><span>PACKET DATA</span></div></div><div class="project-card-copy"><div class="project-label"><span>05 / CODEALPHA PROJECT</span><span class="project-arrow">↗</span></div><h3>Python Packet Sniffer</h3><p>Built with Scapy to capture and inspect network traffic, including source and destination IPs, protocols, and ports.</p><div class="tag-row"><span>Python</span><span>Scapy</span><span>Network analysis</span></div><a class="project-link project-card-link" href="https://github.com/BandariVathanSai20/CodeAlpha_Basic-Packet-Sniffer" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card"><div class="card-visual phishing-visual"><span class="card-code-label">SECURITY AWARENESS / TRAINING</span><div class="phish-envelope">✉</div><div class="phish-message"><b>VERIFY THE SENDER</b><span>Pause before you click.</span></div><div class="phish-signal">CHECK → THINK → REPORT</div></div><div class="project-card-copy"><div class="project-label"><span>06 / CODEALPHA PROJECT</span><span class="project-arrow">↗</span></div><h3>Phishing Awareness Training</h3><p>Created training material on phishing scenarios, warning signs, and prevention practices for security awareness.</p><div class="tag-row"><span>Phishing</span><span>Awareness</span><span>Prevention</span></div><a class="project-link project-card-link" href="https://github.com/BandariVathanSai20/CodeAlpha_Phishing-Awareness-Traning" target="_blank" rel="noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        <article class="project-card experience-card"><div class="experience-icon">CA<span>•</span></div><div class="project-card-copy"><div class="project-label"><span>EXPERIENCE / AUG—SEP 2025</span><span>REMOTE</span></div><h3>Cybersecurity Intern <span class="at-sign">@</span> CodeAlpha</h3><p>Completed a cybersecurity internship and worked on the packet-sniffer and phishing-awareness projects shown here.</p><div class="tag-row"><span>Internship</span><span>Cybersecurity</span><span>Python</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about"><div class="wrap about-layout"><div><p class="section-kicker"><span>02</span> / A LITTLE ABOUT ME</p><h2>Curiosity is my<br><span>starting point.</span></h2></div><div class="about-copy"><p>I’m a final-year Computer Science student specializing in Cybersecurity. My interests sit at the intersection of security engineering, software development, and the systems people rely on every day.</p><p>From exploring network traffic to building secure web applications, I learn best by making things, testing assumptions, and understanding how each layer fits together.</p><div class="about-facts"><div><span>01</span><strong>Security</strong><small>AppSec · VAPT · SOC</small></div><div><span>02</span><strong>Software</strong><small>APIs · Web applications · Data</small></div><div><span>03</span><strong>Mindset</strong><small>Build · Observe · Improve</small></div></div></div></div></section>
+
+    <section class="section wrap stack-section" id="stack"><div class="section-head"><div><p class="section-kicker"><span>03</span> / TECHNICAL TOOLKIT</p><h2>Learning by<br><span>building.</span></h2></div><p class="section-note">A growing toolkit shaped by hands-on projects, security practice, and curiosity.</p></div><div class="stack-grid"><div class="stack-group"><span class="stack-index">01</span><h3>Programming</h3><p>Python: working knowledge <i>·</i> Java: basics <i>·</i> C: basics</p></div><div class="stack-group"><span class="stack-index">02</span><h3>Development tools</h3><p>FastAPI <i>·</i> REST APIs <i>·</i> React <i>·</i> Vite <i>·</i> SQLAlchemy</p></div><div class="stack-group"><span class="stack-index">03</span><h3>Security & tools</h3><p>VAPT fundamentals <i>·</i> OWASP Top 10 <i>·</i> Nmap <i>·</i> Burp Suite <i>·</i> Wireshark <i>·</i> Metasploit</p></div><div class="stack-group"><span class="stack-index">04</span><h3>Systems & data</h3><p>Linux <i>·</i> PostgreSQL <i>·</i> SQL <i>·</i> Git <i>·</i> Troubleshooting</p></div><div class="stack-group"><span class="stack-index">05</span><h3>Security foundations</h3><p>Networking <i>·</i> SOC fundamentals <i>·</i> GRC <i>·</i> DBMS <i>·</i> Data structures</p></div><div class="stack-group stack-note"><span class="stack-bracket">[&nbsp;]</span><p>Always learning.<br><span>Always testing.</span></p></div></div></section>
+
+    <section class="education-section" id="education"><div class="wrap education-layout"><div><p class="section-kicker"><span>04</span> / EDUCATION</p><h2>Grounded in<br><span>strong foundations.</span></h2><p class="education-note">Focused study, hands-on projects, and continuous learning.</p></div><div class="education-content"><article class="education-card"><div class="edu-top"><span>EXPECTED GRADUATION · 2027</span><span class="edu-badge">IN PROGRESS</span></div><h3>B.Tech in Computer Science & Engineering</h3><p>Cybersecurity specialization · Uttaranchal University</p><div class="edu-score"><strong>8.88</strong><span>CGPA / 10</span><span class="score-line"></span><span>Final-year student</span></div><div class="edu-prior"><span>PREVIOUS ACADEMICS</span><strong>12th <b>95.4%</b></strong><strong>10th <b>84.8%</b></strong></div></article><div class="certifications"><div class="cert-heading"><span>SELECTED TRAINING & CERTIFICATES</span><span>01—05</span></div><div class="cert-row"><span>Network Technician Career Path</span><small>Cisco Networking Academy · 2026</small></div><div class="cert-row"><span>Ethical Hacking Training</span><small>Internshala + Skill India / NSDC · 2025</small></div><div class="cert-row"><span>Learn Ethical Hacking From Scratch</span><small>Udemy · 2024</small></div><div class="cert-row"><span>Cybersecurity · Cryptography · Information Security</span><small>Infosys Springboard · 2025</small></div><div class="cert-row"><span>Git & GitHub · UI/UX Design</span><small>Internshala + Skill India / NSDC · 2025</small></div></div></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="contact-grid"></div><div class="wrap contact-layout"><div><p class="section-kicker"><span>05</span> / CONTACT</p><h2>Let’s build<br><span>something secure.</span></h2><p class="contact-note">Open to entry-level SOC analyst and penetration testing roles, plus software development and IT support opportunities.</p></div><div class="contact-links"><a class="contact-email" href="mailto:vathanbkssvs@gmail.com"><span>EMAIL</span><strong>vathanbkssvs@gmail.com</strong><i>↗</i></a><a class="contact-email" href="https://www.linkedin.com/in/vathan20" target="_blank" rel="noreferrer"><span>LINKEDIN</span><strong>linkedin.com/in/vathan20</strong><i>↗</i></a><a class="contact-email" href="https://github.com/BandariVathanSai20" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>BandariVathanSai20</strong><i>↗</i></a><a class="contact-email" href="https://github.com/CyberVaultX9/EvidX9" target="_blank" rel="noreferrer"><span>EVIDX / CYBERVAULTX9</span><strong>View team repository</strong><i>↗</i></a></div></div></section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="#top"><span class="brand-mark">BV<span>.</span></span><span class="brand-name">BANDARI VATHAN SAI</span></a><span class="footer-center">CYBERSECURITY × SOFTWARE <i>·</i> 2026</span><a href="#top" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
 </body>
-
 </html>

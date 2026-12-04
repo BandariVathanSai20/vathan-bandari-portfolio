@@ -1,139 +1,52 @@
-window.onload = function () {
+(() => {
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('#site-nav');
 
-/* MATRIX BACKGROUND */
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open', !expanded);
+    });
 
-const canvas = document.getElementById("matrix");
+    nav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
 
-if(canvas){
+  const clock = document.querySelector('#local-clock');
+  if (clock) {
+    const updateClock = () => {
+      const now = new Date();
+      clock.textContent = new Intl.DateTimeFormat(undefined, {
+        hour: '2-digit', minute: '2-digit', second: '2-digit'
+      }).format(now);
+      clock.dateTime = now.toISOString();
+    };
+    updateClock();
+    window.setInterval(updateClock, 1000);
+  }
 
-const ctx = canvas.getContext("2d");
+  const revealItems = document.querySelectorAll(
+    '.featured-project, .project-card, .about-layout, .stack-grid, .education-card, .certifications, .contact-layout'
+  );
+  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          currentObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
 
-canvas.height = window.innerHeight;
-canvas.width = window.innerWidth;
-
-const letters = "01ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-const fontSize = 14;
-const columns = canvas.width / fontSize;
-
-const drops = [];
-
-for(let x=0;x<columns;x++) drops[x]=1;
-
-function draw(){
-
-ctx.fillStyle = "rgba(0,0,0,0.25)";
-ctx.fillRect(0,0,canvas.width,canvas.height);
-
-ctx.fillStyle="#013220";
-ctx.font = fontSize + "px monospace";
-
-for(let i=0;i<drops.length;i++){
-
-const text=letters.charAt(Math.floor(Math.random()*letters.length));
-
-ctx.fillText(text,i*fontSize,drops[i]*fontSize);
-
-if(drops[i]*fontSize>canvas.height && Math.random()>0.975)
-drops[i]=0;
-
-drops[i]++;
-
-}
-
-}
-
-setInterval(draw,33);
-
-}
-
-
-/* TERMINAL INTRO */
-
-const terminal=document.getElementById("terminal-text");
-
-if(!terminal){
-
-document.getElementById("main-content").style.display="block";
-return;
-
-}
-
-const messages=[
-"> initializing system...",
-"> loading cybersecurity portfolio...",
-"> verifying identity...",
-"> access granted"
-];
-
-let line=0;
-let char=0;
-
-function type(){
-
-if(line < messages.length){
-
-if(char < messages[line].length){
-
-terminal.innerHTML+=messages[line].charAt(char);
-
-char++;
-
-setTimeout(type,40);
-
-}else{
-
-terminal.innerHTML+="<br>";
-
-line++;
-
-char=0;
-
-setTimeout(type,500);
-
-}
-
-}else{
-
-setTimeout(()=>{
-
-document.getElementById("terminal-intro").style.display="none";
-document.getElementById("main-content").style.display="block";
-
-startTyping();
-
-},800);
-
-}
-
-}
-
-type();
-
-
-/* HEADER TYPING */
-
-function startTyping(){
-
-const title="Bandari Vathan Sai | Cybersecurity Portfolio";
-
-let i=0;
-
-function typing(){
-
-if(i < title.length){
-
-document.querySelector(".typing").innerHTML+=title.charAt(i);
-
-i++;
-
-setTimeout(typing,100);
-
-}
-
-}
-
-typing();
-
-}
-
-};
+    revealItems.forEach((item, index) => {
+      item.classList.add('reveal');
+      item.style.transitionDelay = `${Math.min(index % 3, 2) * 90}ms`;
+      observer.observe(item);
+    });
+  }
+})();
